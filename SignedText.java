@@ -4,8 +4,8 @@ public class SignedText {
         name and the second parameter is a last name. The length of the second parameter is always
         greater than or equal to 1.  */
 
-    private String firstName;
-    private String lastName;
+    private final String firstName;
+    private final String lastName;
     private String signature = "";
 
     public SignedText(String first, String last) {
